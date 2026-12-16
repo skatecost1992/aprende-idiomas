@@ -5,8 +5,7 @@
       "entidad": "Fondo Nacional del Ahorro",
       "plazo": "Hasta 30 años",
       "fuente": "https://www.fna.gov.co/vivienda/credito-hipotecario",
-      "tasa": null,
-      "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.fna.gov.co/vivienda/credito-hipotecario\nCall log:\n  - navigating to \"https://www.fna.gov.co/vivienda/credito-hipotecario\", waiting until \"domcontentloaded\"\n"
+      "tasa": null
     },
     {
       "entidad": "Bancolombia",
